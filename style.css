@@ -1,0 +1,255 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.img1{
+    /* display: flex; */
+   /* margin-top: 300px; */
+    width: 100%;
+    height: 300px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: skye;
+    animation-iteration-count: infinite;
+  
+}
+.img2{
+    /* display: inline; */
+   margin-top: 320px;
+    width: 100%;
+    height: 270px;
+    position: absolute;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: house;
+    animation-iteration-count: infinite;
+}
+.img3{
+    /* display: inline; */
+    width: 100%;
+    height: 150px;
+    position: absolute;
+    margin-top: 30px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: road;
+    animation-iteration-count: infinite;
+
+}
+.img4{
+    width: 100%;
+    height: 400px;
+}
+.bird{
+    position: absolute;
+    width: 250px;
+    margin-right: 100%;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: bird;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-delay: 3s;
+    animation-iteration-count: infinite;
+}
+@keyframes bird {
+    from{
+        transform: translate(-1200px, 0px);
+
+    }
+    to{
+        transform: translate( 0px, 30px);
+    }
+    
+}
+.img5{
+    position: absolute;
+    width: 150px;
+    /* margin-right: 100%; */
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: rider;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-delay: 3s;
+    animation-iteration-count: infinite;
+}
+@keyframes rider {
+    from{
+        transform: translate(1000px, 300px);
+
+    }
+    to{
+        transform: translate(-1000px, 300px);
+    }
+    
+}
+.img6{
+    
+    position: absolute;
+    width: 350px;
+    /* margin-right: 100%; */
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: plane;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+@keyframes plane {
+    from{
+        transform: translate(1200px, 0px);
+
+    }
+    to{
+        transform: translate( 0px, 50px);
+    }
+    
+}
+.img7{
+    
+    position: absolute;
+    width: 100px;
+    /* margin-right: 100%; */
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: bicycle;
+    animation-duration: 9s;
+    animation-timing-function: linear;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+@keyframes bicycle {
+    from{
+        transform: translate(-1500px, 510px);
+
+    }
+    to{
+        transform: translate( 1500px, 510px);
+    }
+}
+.img8{
+    width: 150px;
+    /* margin-right: 100%; */
+    position: absolute;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: helicopter;
+    animation-duration: 8s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+}
+@keyframes helicopter {
+    from{
+        transform: translate(1500px, 200px);
+
+    }
+    to{
+        transform: translate(-1500px, 0px);
+    }
+}
+.img9{
+    position: absolute;
+    width: 120px;
+    /* margin-right: 100%; */
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: lady;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-delay: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes lady {
+    from{
+        transform: translate(-1500px, 230px);
+
+    }
+    to{
+        transform: translate( 0px, 230px);
+    }
+    
+}
+.img10{
+    position: absolute;
+    width: 150px;
+    /* margin-right: 100%; */
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: sport-car;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-delay: 10s;
+    animation-iteration-count: infinite;
+}
+@keyframes sport-car {
+    from{
+        transform: translate(-1400px, 500px);
+
+    }
+    to{
+        transform: translate( 0px, 500px);
+    }
+    
+}
+.img11{
+    position: absolute;
+    width: 120px;
+    /* margin-right: 100%; */
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: man;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-delay: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes man {
+    from{
+        transform: translate(100px, 230px);
+
+    }
+    to{
+        transform: translate(-1300px, 230px);
+    }
+    
+}
+.img12{
+    position: absolute;
+    width: 150px;
+    /* margin-right: 100%; */
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: police-car;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-delay: 6s;
+    animation-iteration-count: infinite;
+}
+@keyframes police-car {
+    from{
+        transform: translate(10px, 310px);
+
+    }
+    to{
+        transform: translate(-1300px, 310px);
+    }
+    
+}
+.van{
+    position: absolute;
+    width: 200px;
+    /* margin-right: 100%; */
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: van;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-delay: 6s;
+    animation-iteration-count: infinite;
+}
+@keyframes van {
+    from{
+        transform: translate(10px, 350px);
+
+    }
+    to{
+        transform: translate(-1300px, 350px);
+    }
+    
+}
+
